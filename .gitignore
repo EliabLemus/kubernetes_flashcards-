@@ -1,0 +1,36 @@
+# Entorno virtual de Python
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de distribución y compilación
+dist/
+build/
+*.egg-info/
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de registro
+*.log
+
+# Archivos de entorno
+.env
+.venv
+env.bak/
+venv.bak/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
